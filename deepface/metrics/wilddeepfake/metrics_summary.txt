@@ -1,0 +1,20 @@
+EVALUATION RESULTS - Deepface on WildDeepFake Dataset
+============================================================
+Total images processed: 189713
+Real images: 97055
+Spoof images: 92658
+Average processing time: 63.59 ms per image
+
+Confusion Matrix:
+[[18653 74005]
+ [19982 77073]]
+
+Accuracy:  0.5046
+Precision: 0.5102
+Recall:    0.7941
+F1-Score:  0.6212
+AUC-ROC:   0.4674
+EER:       0.5641
+APCER:     0.7987
+BPCER:     0.2059
+ACER:      0.5023

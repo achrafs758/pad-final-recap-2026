@@ -1,0 +1,20 @@
+EVALUATION RESULTS - Deepface on CASIA_FASD Dataset
+============================================================
+Total images processed: 2660
+Real images: 674
+Spoof images: 1986
+Average processing time: 63.54 ms per image
+
+Confusion Matrix:
+[[1953   33]
+ [  72  602]]
+
+Accuracy:  0.9605
+Precision: 0.9480
+Recall:    0.8932
+F1-Score:  0.9198
+AUC-ROC:   0.8940
+EER:       0.0836
+APCER:     0.0166
+BPCER:     0.1068
+ACER:      0.0617

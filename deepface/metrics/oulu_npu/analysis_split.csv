@@ -1,0 +1,5 @@
+folder_structure,folder_type,total_images,correct_predictions,accuracy,avg_processing_time_ms
+false,fake,1358,387,0.2849779086892489,332.25393944882154
+false/.ipynb_checkpoints,fake,5,2,0.4,292.73524284362793
+true,real,343,342,0.9970845481049563,338.45272008601154
+true/.ipynb_checkpoints,real,3,3,1.0,320.12025515238446

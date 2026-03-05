@@ -1,0 +1,67 @@
+OVERALL EVALUATION RESULTS - Deepface on LCC_FASD (All Splits)
+======================================================================
+Total images processed: 18827
+Real images: 1942
+Spoof images: 16885
+Average processing time: 146.50 ms per image
+
+Overall Confusion Matrix:
+[[6577 10308]
+ [42 1900]]
+
+Accuracy:  0.4503
+Precision: 0.1556
+Recall:    0.9784
+F1-Score:  0.2686
+AUC-ROC:   0.4444
+EER:       0.5148
+APCER:     0.6105
+BPCER:     0.0216
+ACER:      0.3161
+
+
+======================================================================
+PERFORMANCE BY SPLIT:
+======================================================================
+
+TRAINING SPLIT:
+--------------------------------------------------
+Images: 8299 (Real: 1223, Spoof: 7076)
+Avg time: 174.95 ms
+Confusion Matrix: [[2905 4171], [28 1195]]
+Accuracy:  0.4940
+Precision: 0.2227
+Recall:    0.9771
+F1-Score:  0.3627
+AUC-ROC:   0.4134
+APCER:     0.5895
+BPCER:     0.0229
+ACER:      0.3062
+
+DEVELOPMENT SPLIT:
+--------------------------------------------------
+Images: 2948 (Real: 405, Spoof: 2543)
+Avg time: 138.01 ms
+Confusion Matrix: [[681 1862], [3 402]]
+Accuracy:  0.3674
+Precision: 0.1776
+Recall:    0.9926
+F1-Score:  0.3012
+AUC-ROC:   0.4751
+APCER:     0.7322
+BPCER:     0.0074
+ACER:      0.3698
+
+EVALUATION SPLIT:
+--------------------------------------------------
+Images: 7580 (Real: 314, Spoof: 7266)
+Avg time: 118.67 ms
+Confusion Matrix: [[2991 4275], [11 303]]
+Accuracy:  0.4346
+Precision: 0.0662
+Recall:    0.9650
+F1-Score:  0.1239
+AUC-ROC:   0.4848
+APCER:     0.5884
+BPCER:     0.0350
+ACER:      0.3117

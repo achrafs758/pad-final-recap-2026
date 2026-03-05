@@ -1,0 +1,20 @@
+EVALUATION RESULTS - V2 on WildDeepFake Dataset
+============================================================
+Total images processed: 188589
+Real images: 96075
+Spoof images: 92514
+Average processing time: 89.54 ms per image
+
+Confusion Matrix:
+[[22607 69907]
+ [22880 73195]]
+
+Accuracy:  0.5080
+Precision: 0.5115
+Recall:    0.7619
+F1-Score:  0.6121
+AUC-ROC:   0.5068
+EER:       0.4879
+APCER:     0.7556
+BPCER:     0.2381
+ACER:      0.4969

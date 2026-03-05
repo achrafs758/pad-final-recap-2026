@@ -1,0 +1,7 @@
+folder_structure,folder_type,total_images,correct_predictions,accuracy,avg_processing_time_ms
+LCC_FASD_evaluation/spoof/.,fake,7250,2991,0.412551724137931,127.92928011664029
+LCC_FASD_training/spoof/.,fake,7061,2929,0.4148137657555587,104.75568838218102
+LCC_FASD_development/spoof/.,fake,2542,699,0.27498033044846576,133.01720138988
+LCC_FASD_training/real/.,real,1222,1189,0.9729950900163666,93.59174371741211
+LCC_FASD_development/real/.,real,405,395,0.9753086419753086,131.95857413021133
+LCC_FASD_evaluation/real/.,real,314,306,0.9745222929936306,135.3263953688798

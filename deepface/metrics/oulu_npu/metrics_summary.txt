@@ -1,0 +1,20 @@
+EVALUATION RESULTS - Deepface on Oulu-NPU
+======================================================================
+Total images processed: 1709
+Real/Bonafide images: 346
+Fake/Spoof images: 1363
+Average processing time: 333.36 ms per image
+
+Confusion Matrix:
+[[389 974]
+ [1 345]]
+
+Accuracy:  0.4295
+Precision: 0.2616
+Recall:    0.9971
+F1-Score:  0.4144
+AUC-ROC:   0.4863
+EER:       0.4982
+APCER:     0.7146
+BPCER:     0.0029
+ACER:      0.3587

@@ -1,0 +1,7 @@
+split,split_display,folder_type,total_images,correct_predictions,accuracy,avg_processing_time_ms
+LCC_FASD_development,Development,real,405,402,0.9925925925925926,186.66388782454126
+LCC_FASD_development,Development,spoof,2543,681,0.26779394416044044,130.2572877398636
+LCC_FASD_evaluation,Evaluation,real,314,303,0.964968152866242,135.99999770996678
+LCC_FASD_evaluation,Evaluation,spoof,7266,2991,0.4116432700247729,117.91651015303991
+LCC_FASD_training,Training,real,1223,1195,0.9771054783319706,199.82697022126916
+LCC_FASD_training,Training,spoof,7076,2905,0.41054267947993217,170.64931191853577

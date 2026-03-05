@@ -1,0 +1,20 @@
+EVALUATION RESULTS - V2 on SiW Dataset
+============================================================
+Total images processed: 7590
+Real images: 6076
+Spoof images: 1514
+Average processing time: 77.08 ms per image
+
+Confusion Matrix:
+[[1232  282]
+ [2136 3940]]
+
+Accuracy:  0.6814
+Precision: 0.9332
+Recall:    0.6485
+F1-Score:  0.7652
+AUC-ROC:   0.8029
+EER:       0.2682
+APCER:     0.1863
+BPCER:     0.3515
+ACER:      0.2689

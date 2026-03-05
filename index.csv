@@ -1,0 +1,11 @@
+tool,dataset,path
+deepface,casia_fasd,deepface\metrics\casia_fasd\metrics_summary.txt
+deepface,siw,deepface\metrics\siw\metrics_summary.txt
+deepface,wilddeepfake,deepface\metrics\wilddeepfake\metrics_summary.txt
+deepface,lcc_fasd,deepface\metrics\lcc_fasd\metrics_summary.txt
+deepface,oulu_npu,deepface\metrics\oulu_npu\metrics_summary.txt
+minifasnet,casia_fasd,minifasnet\metrics\casia_fasd\metrics_summary.txt
+minifasnet,siw,minifasnet\metrics\siw\metrics_summary.txt
+minifasnet,wilddeepfake,minifasnet\metrics\wilddeepfake\metrics_summary.txt
+minifasnet,lcc_fasd,minifasnet\metrics\lcc_fasd\metrics_summary.txt
+minifasnet,oulu_npu,minifasnet\metrics\oulu_npu\metrics_summary.txt

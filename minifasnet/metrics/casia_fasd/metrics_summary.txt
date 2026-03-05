@@ -1,0 +1,20 @@
+EVALUATION RESULTS - V2 on CASIA_FASD Dataset
+============================================================
+Total images processed: 2660
+Real images: 674
+Spoof images: 1986
+Average processing time: 73.02 ms per image
+
+Confusion Matrix:
+[[1956   30]
+ [ 100  574]]
+
+Accuracy:  0.9511
+Precision: 0.9503
+Recall:    0.8516
+F1-Score:  0.8983
+AUC-ROC:   0.9769
+EER:       0.0720
+APCER:     0.0151
+BPCER:     0.1484
+ACER:      0.0817
